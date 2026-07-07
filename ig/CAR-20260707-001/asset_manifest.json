@@ -1,0 +1,60 @@
+{
+  "status": "local_assets_ready",
+  "carousel_id": "CAR-20260707-001",
+  "repo_dir": "hosting/gotrip-ig-assets",
+  "asset_root": "ig",
+  "pages_base_url": "",
+  "image_count": 7,
+  "updated_at": "2026-07-07T17:22:18",
+  "images": [
+    {
+      "order": 1,
+      "filename": "CAR-20260707-001_01.jpg",
+      "source": "output/carousel_full/CAR-20260707-001_toyama_kurobe_canyon_route/04_ig_ready/CAR-20260707-001_01.jpg",
+      "hosted_path": "hosting/gotrip-ig-assets/ig/CAR-20260707-001/CAR-20260707-001_01.jpg",
+      "public_url": ""
+    },
+    {
+      "order": 2,
+      "filename": "CAR-20260707-001_02.jpg",
+      "source": "output/carousel_full/CAR-20260707-001_toyama_kurobe_canyon_route/04_ig_ready/CAR-20260707-001_02.jpg",
+      "hosted_path": "hosting/gotrip-ig-assets/ig/CAR-20260707-001/CAR-20260707-001_02.jpg",
+      "public_url": ""
+    },
+    {
+      "order": 3,
+      "filename": "CAR-20260707-001_03.jpg",
+      "source": "output/carousel_full/CAR-20260707-001_toyama_kurobe_canyon_route/04_ig_ready/CAR-20260707-001_03.jpg",
+      "hosted_path": "hosting/gotrip-ig-assets/ig/CAR-20260707-001/CAR-20260707-001_03.jpg",
+      "public_url": ""
+    },
+    {
+      "order": 4,
+      "filename": "CAR-20260707-001_04.jpg",
+      "source": "output/carousel_full/CAR-20260707-001_toyama_kurobe_canyon_route/04_ig_ready/CAR-20260707-001_04.jpg",
+      "hosted_path": "hosting/gotrip-ig-assets/ig/CAR-20260707-001/CAR-20260707-001_04.jpg",
+      "public_url": ""
+    },
+    {
+      "order": 5,
+      "filename": "CAR-20260707-001_05.jpg",
+      "source": "output/carousel_full/CAR-20260707-001_toyama_kurobe_canyon_route/04_ig_ready/CAR-20260707-001_05.jpg",
+      "hosted_path": "hosting/gotrip-ig-assets/ig/CAR-20260707-001/CAR-20260707-001_05.jpg",
+      "public_url": ""
+    },
+    {
+      "order": 6,
+      "filename": "CAR-20260707-001_06.jpg",
+      "source": "output/carousel_full/CAR-20260707-001_toyama_kurobe_canyon_route/04_ig_ready/CAR-20260707-001_06.jpg",
+      "hosted_path": "hosting/gotrip-ig-assets/ig/CAR-20260707-001/CAR-20260707-001_06.jpg",
+      "public_url": ""
+    },
+    {
+      "order": 7,
+      "filename": "CAR-20260707-001_07.jpg",
+      "source": "output/carousel_full/CAR-20260707-001_toyama_kurobe_canyon_route/04_ig_ready/CAR-20260707-001_07.jpg",
+      "hosted_path": "hosting/gotrip-ig-assets/ig/CAR-20260707-001/CAR-20260707-001_07.jpg",
+      "public_url": ""
+    }
+  ]
+}
